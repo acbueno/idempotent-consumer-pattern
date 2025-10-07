@@ -1,0 +1,17 @@
+server:
+  port: 0 # mude para 8082 na segunda instância
+
+spring:
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+    listener:
+      simple:
+        acknowledge-mode: manual
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
